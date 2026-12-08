@@ -30,11 +30,11 @@ Senior Site Reliability Engineer @ de Bijenkorf, The Netherlands
 
 ### 🚀 Latest releases I've contributed to
 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) [`jenkins-5.14.17`](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.17) - Jenkins helm charts
-- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261130.0`](https://github.com/gvisor/gvisor/releases/tag/release-20261130.0) - Application Kernel for Containers
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) [`jenkins-5.14.22`](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.22) - Jenkins helm charts
+- [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) [`v7.3.0`](https://github.com/stefanzweifel/git-auto-commit-action/releases/tag/v7.3.0) - Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.
+- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261207.0`](https://github.com/gvisor/gvisor/releases/tag/release-20261207.0) - Application Kernel for Containers
 - [redpanda-data/helm-charts](https://github.com/redpanda-data/helm-charts) [`kminion-0.20.1`](https://github.com/redpanda-data/helm-charts/releases/tag/kminion-0.20.1) - Redpanda Helm Chart
 - [iljanev/ha-horizontal-gauge-card](https://github.com/iljanev/ha-horizontal-gauge-card) [`v1.0.9`](https://github.com/iljanev/ha-horizontal-gauge-card/releases/tag/v1.0.9) - Horizontal gauge card for Home Assistant. Inspired by tile card and A little bit of Mushroom Cards
-- [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) [`v7.2.1`](https://github.com/stefanzweifel/git-auto-commit-action/releases/tag/v7.2.1) - Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.
 
 ### ⭐ Recent Stars
 

@@ -6,8 +6,8 @@ Senior Site Reliability Engineer @ de Bijenkorf, The Netherlands
 
 ### 🛠️ Recent contributions
 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts
 - [gvisor/gvisor](https://github.com/gvisor/gvisor) - Application Kernel for Containers
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts
 - [kvanzuijlen/esphome-mcp](https://github.com/kvanzuijlen/esphome-mcp) - 
 - [kvanzuijlen/zeversolar](https://github.com/kvanzuijlen/zeversolar) - 
 - [iljanev/ha-horizontal-gauge-card](https://github.com/iljanev/ha-horizontal-gauge-card) - Horizontal gauge card for Home Assistant. Inspired by tile card and A little bit of Mushroom Cards
@@ -22,18 +22,18 @@ Senior Site Reliability Engineer @ de Bijenkorf, The Netherlands
 
 ### 🚧 My recent Pull Requests
 
+- [Fix KPN Box 14 setup: non-blocking firmware check and ignore telemetry events](https://github.com/JoppieToppie/kpn-box-ha/pull/8) on [JoppieToppie/kpn-box-ha](https://github.com/JoppieToppie/kpn-box-ha)
 - [netstack: segment forwarded GRO packets instead of dropping them](https://github.com/gvisor/gvisor/pull/17750) on [gvisor/gvisor](https://github.com/gvisor/gvisor)
 - [chore: unblock renovate updates for inbound-agent](https://github.com/jenkinsci/helm-charts/pull/1791) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts)
 - [chore: fix renovate config for inbound-agent versioning](https://github.com/jenkinsci/helm-charts/pull/1790) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts)
 - [devpts: apply mode and gid to replicas, not the root directory](https://github.com/gvisor/gvisor/pull/14762) on [gvisor/gvisor](https://github.com/gvisor/gvisor)
-- [Allow builds in environments where a PTY is unavailable](https://github.com/paketo-buildpacks/libpak/pull/469) on [paketo-buildpacks/libpak](https://github.com/paketo-buildpacks/libpak)
 
 ### 🚀 Latest releases I've contributed to
 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) [`jenkins-5.14.22`](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.22) - Jenkins helm charts
-- [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) [`v7.3.0`](https://github.com/stefanzweifel/git-auto-commit-action/releases/tag/v7.3.0) - Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.
-- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261207.0`](https://github.com/gvisor/gvisor/releases/tag/release-20261207.0) - Application Kernel for Containers
-- [redpanda-data/helm-charts](https://github.com/redpanda-data/helm-charts) [`kminion-0.20.1`](https://github.com/redpanda-data/helm-charts/releases/tag/kminion-0.20.1) - Redpanda Helm Chart
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) [`jenkins-5.15.12`](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.12) - Jenkins helm charts
+- [redpanda-data/helm-charts](https://github.com/redpanda-data/helm-charts) [`operator/v26.2.8`](https://github.com/redpanda-data/helm-charts/releases/tag/operator/v26.2.8) - Redpanda Helm Chart
+- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261207.4`](https://github.com/gvisor/gvisor/releases/tag/release-20261207.4) - Application Kernel for Containers
+- [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) [`v7.3.1`](https://github.com/stefanzweifel/git-auto-commit-action/releases/tag/v7.3.1) - Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use case.
 - [iljanev/ha-horizontal-gauge-card](https://github.com/iljanev/ha-horizontal-gauge-card) [`v1.0.9`](https://github.com/iljanev/ha-horizontal-gauge-card/releases/tag/v1.0.9) - Horizontal gauge card for Home Assistant. Inspired by tile card and A little bit of Mushroom Cards
 
 ### ⭐ Recent Stars

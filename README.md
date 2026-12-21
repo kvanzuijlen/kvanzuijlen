@@ -30,9 +30,9 @@ Senior Site Reliability Engineer @ de Bijenkorf, The Netherlands
 
 ### 🚀 Latest releases I've contributed to
 
+- [redpanda-data/helm-charts](https://github.com/redpanda-data/helm-charts) [`operator/v26.3.3`](https://github.com/redpanda-data/helm-charts/releases/tag/operator/v26.3.3) - Redpanda Helm Chart
+- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261221.0`](https://github.com/gvisor/gvisor/releases/tag/release-20261221.0) - Application Kernel for Containers
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) [`jenkins-5.15.20`](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.20) - Jenkins helm charts
-- [gvisor/gvisor](https://github.com/gvisor/gvisor) [`release-20261214.0`](https://github.com/gvisor/gvisor/releases/tag/release-20261214.0) - Application Kernel for Containers
-- [redpanda-data/helm-charts](https://github.com/redpanda-data/helm-charts) [`operator/v26.2.8`](https://github.com/redpanda-data/helm-charts/releases/tag/operator/v26.2.8) - Redpanda Helm Chart
 - [iljanev/ha-horizontal-gauge-card](https://github.com/iljanev/ha-horizontal-gauge-card) [`v1.0.9`](https://github.com/iljanev/ha-horizontal-gauge-card/releases/tag/v1.0.9) - Horizontal gauge card for Home Assistant. Inspired by tile card and A little bit of Mushroom Cards
 - [kvanzuijlen/zeversolar](https://github.com/kvanzuijlen/zeversolar) [`0.4.0`](https://github.com/kvanzuijlen/zeversolar/releases/tag/0.4.0) - 
 
